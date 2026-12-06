@@ -1,4 +1,4 @@
-curl -fsSL open-jarvis.github.io/OpenJarvis/install.sh | bash<div align="center">
+ah bájamelocurl -fsSL open-jarvis.github.io/OpenJarvis/install.sh | bash<div align="center">
   <img alt="OpenJarvis" src="assets/OpenJarvis_Horizontal_Logo.png" width="400">
 
   <p><i>Personal AI, On Personal Devices.</i></p>
